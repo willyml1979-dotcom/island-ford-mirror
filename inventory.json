@@ -1,10 +1,21 @@
 {
   "dealership": "Island Ford",
-  "generated_at": "2026-11-18T21:02:58",
-  "vehicle_count": 460,
+  "generated_at": "2026-12-10T00:23:30",
+  "vehicle_count": 463,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
+    {
+      "name": "1991 Acura Integra LS | Moonroof | CD Player | TOW OFF THE LOT",
+      "vin": "JH4DA9451MS804096",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/5429e33132b5.html",
+      "year": 1991,
+      "make": "Acura",
+      "model": "Integra",
+      "condition": "used",
+      "price": 3999.0,
+      "price_currency": "CAD"
+    },
     {
       "name": "1997 Subaru Legacy Sedan GT | Manual | Moonroof | Tow Off The Lot",
       "vin": "4S3BD6750V6202746",
@@ -13,18 +24,18 @@
       "make": "Subaru",
       "model": "Legacy",
       "condition": "used",
-      "price": 1999.0,
+      "price": 1588.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2003 GMC Sierra 2500HD Extended Cab SLT | Trailer Tow Hitch | Bluetooth | As Is",
-      "vin": "1GTHK29123E113458",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/b79031c50e53.html",
-      "year": 2003,
-      "make": "GMC",
-      "model": "Sierra 2500HD",
+      "name": "2004 Ford F-150 XLT | CD Player | TOW OFF THE LOT",
+      "vin": "1FTRW12W34KD90163",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/ed352903cb44.html",
+      "year": 2004,
+      "make": "Ford",
+      "model": "F-150",
       "condition": "used",
-      "price": 15999.0,
+      "price": 6999.0,
       "price_currency": "CAD"
     },
     {
@@ -36,6 +47,28 @@
       "model": "3 Door Hardtop",
       "condition": "used",
       "price": 3999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2005 Ford F-150 Regular Cab XL | Canopy | CD Player | TOW OFF THE LOT",
+      "vin": "1FTRF12255KC47262",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/6c6a72fd48ad.html",
+      "year": 2005,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 6900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2006 Toyota Prius Hybrid | CD Player | Low Kms | TOW OFF THE LOT",
+      "vin": "JTDKB22U967514542",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/6be19b41836f.html",
+      "year": 2006,
+      "make": "Toyota",
+      "model": "Prius Hybrid",
+      "condition": "used",
+      "price": 2799.0,
       "price_currency": "CAD"
     },
     {
@@ -68,29 +101,29 @@
       "make": "Ford",
       "model": "Escape",
       "condition": "used",
-      "price": 4900.0,
+      "price": 2600.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2010 Ford Escape XLT | 1 Owner | No Accidents | Tow Off The Lot",
-      "vin": "1FMCU9DG4AKC74719",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/d90f97ca489b.html",
+      "name": "2008 Jeep Grand Cherokee Laredo | Diesel | Moonroof | Trailer Tow Hitch | TOW OFF THE LOT",
+      "vin": "1J8HR48M68C128690",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/3d97f1250f21.html",
+      "year": 2008,
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "condition": "used",
+      "price": 5999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2010 Subaru Impreza Moonroof | CD Player | TOW OFF THE LOT",
+      "vin": "1F1GH6C62AH815058",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/0182b51b0272.html",
       "year": 2010,
-      "make": "Ford",
-      "model": "Escape",
+      "make": "Subaru",
+      "model": "Impreza",
       "condition": "used",
-      "price": 4900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2011 Ford F-150 XLT | Tow Hitch | TOW OFF THE LOT",
-      "vin": "1FTFW1EF5BFC61586",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/4b9713477471.html",
-      "year": 2011,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 2999.0,
+      "price": 3900.0,
       "price_currency": "CAD"
     },
     {
@@ -105,58 +138,47 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2011 Honda CR-V EX-L Navi | Moonroof | Trailer Tow Hitch",
-      "vin": "5J6RE4H7XBL803041",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/02bb6f21cfcb.html",
+      "name": "2011 Volvo C30 T5 Level I | CD Player | Moonroof | TOW OFF THE LOT",
+      "vin": "YV1672MK8B2207427",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/904e36d9cfbd.html",
       "year": 2011,
-      "make": "Honda",
-      "model": "CR-V",
+      "make": "Volvo",
+      "model": "C30 T5 Level I",
       "condition": "used",
-      "price": 15999.0,
+      "price": 6999.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2011 Volkswagen Jetta Sedan Highline",
-      "vin": "3VWLL7AJ5BM069817",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/66ccdeb25770.html",
-      "year": 2011,
-      "make": "Volkswagen",
-      "model": "Jetta",
+      "name": "2012 Land Rover Range Rover SC Autobiography | Navigation | Moonroof",
+      "vin": "SALMP1E41CA385851",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/4c0f4acbdaf4.html",
+      "year": 2012,
+      "make": "Land",
+      "model": "Rover Range Rover SC Autobiography",
       "condition": "used",
-      "price": 3999.0,
+      "price": 11900.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2013 Dodge Grand Caravan Passenger Van SE | CD Player | TOW OFF THE LOT",
-      "vin": "2C4RDGBG3DR504102",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/308be159a945.html",
+      "name": "2013 Jeep Grand Cherokee Laredo | Dual Climate Control | TOW OFF THE LOT",
+      "vin": "1C4RJFAG4DC576021",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/b2036551e865.html",
       "year": 2013,
-      "make": "Dodge",
-      "model": "Grand Caravan",
+      "make": "Jeep",
+      "model": "Grand Cherokee",
       "condition": "used",
-      "price": 999.0,
+      "price": 5999.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2013 Ford F-150 XLT | Trailer Tow Package | TOW OF THE LOT",
-      "vin": "1FTFW1ET1DFC98935",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/1235e1b597ee.html",
+      "name": "2013 Subaru XV Crosstrek 2.0i w/Touring Pkg | Moonroof | CD Player | TOW OFF THE LOT",
+      "vin": "JF2GPAVC8D1845599",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/a71df09068f3.html",
       "year": 2013,
-      "make": "Ford",
-      "model": "F-150",
+      "make": "Subaru",
+      "model": "XV Crosstrek 2.0i w/Touring Pkg",
       "condition": "used",
-      "price": 8888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2013 GMC Sierra 1500 SL | Tonneau Cover | No Accidents | As Is",
-      "vin": "1GTR2UEA9DZ389099",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/939105d0c9e1.html",
-      "year": 2013,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "used",
-      "price": 14999.0,
+      "price": 7499.0,
       "price_currency": "CAD"
     },
     {
@@ -182,36 +204,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2014 Ford F-150 XLT | Tonneau Cover | TOW OFF THE LOT",
-      "vin": "1FTFW1ET5EFB78346",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/d5f0171a03da.html",
+      "name": "2014 Ford Explorer Sport | Drive Modes | 1 Owner | No Accidents",
+      "vin": "1FM5K8GT2EGC14819",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/d46fb11f60ca.html",
       "year": 2014,
       "make": "Ford",
-      "model": "F-150",
+      "model": "Explorer",
       "condition": "used",
-      "price": 2999.0,
+      "price": 12900.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2014 Ford F-150 XLT | Tonneau Cover | Trailer Pkg | No Accidents",
-      "vin": "1FTFW1ET6EKG38864",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/292c53ffe29b.html",
+      "name": "2014 Ford Transit Connect Cargo Van XLT | Trailer Tow Hitch | 1 Owner",
+      "vin": "NM0LS7F77E1146592",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/4dd333031fa2.html",
       "year": 2014,
       "make": "Ford",
-      "model": "F-150",
+      "model": "Transit Connect",
       "condition": "used",
-      "price": 23999.0,
+      "price": 13999.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2014 Nissan Versa Note S | CD Player | Air Conditioning | As Is",
+      "name": "2014 Nissan Versa Note S | CD Player | Air Conditioning | TOW OFF THE LOT",
       "vin": "3N1CE2CP1EL357591",
       "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/e3c809b642f2.html",
       "year": 2014,
       "make": "Nissan",
       "model": "Versa",
       "condition": "used",
-      "price": 4999.0,
+      "price": 3900.0,
       "price_currency": "CAD"
     },
     {
@@ -237,6 +259,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2014 Toyota Corolla S | Moonroof | CD Player | No Accidents | TOW OFF THE LOT",
+      "vin": "2T1BURHE6EC094819",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/fab385cb77f7.html",
+      "year": 2014,
+      "make": "Toyota",
+      "model": "Corolla",
+      "condition": "used",
+      "price": 8999.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2015 Audi Q3 TOW OF THE LOT | Progressiv | Navigation | AWD",
       "vin": "WA1EFEFS8FR008453",
       "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/3ca492958697.html",
@@ -248,17 +281,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2015 Audi S4 Sedan Technik | Moonroof | No Accidents | Low Kms",
-      "vin": "WAUFGCFL5FA006935",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/7768aa0d2b11.html",
-      "year": 2015,
-      "make": "Audi",
-      "model": "S4",
-      "condition": "used",
-      "price": 19999.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2015 Chrysler 200 S | Navigation | Moonroof | Dual Climate Control",
       "vin": "1C3CCCBGXFN608964",
       "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/e211372ab87e.html",
@@ -266,7 +288,7 @@
       "make": "Chrysler",
       "model": "200 S",
       "condition": "used",
-      "price": 8499.0,
+      "price": 7999.0,
       "price_currency": "CAD"
     },
     {
@@ -281,25 +303,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2015 Hyundai Sonata GL | Drive Modes | Heated Front Seats | As Is",
+      "name": "2015 Hyundai Sonata GL | Drive Modes | TOW OF THE LOT",
       "vin": "5NPE24AF2FH225610",
       "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/e82a83e5eecc.html",
       "year": 2015,
       "make": "Hyundai",
       "model": "Sonata",
       "condition": "used",
-      "price": 4900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2015 Jeep Cherokee Limited | Navigation | Drive Modes | Twin Moonroof",
-      "vin": "1C4PJMDS8FW767163",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/a18554392f41.html",
-      "year": 2015,
-      "make": "Jeep",
-      "model": "Cherokee",
-      "condition": "used",
-      "price": 11999.0,
+      "price": 4488.0,
       "price_currency": "CAD"
     },
     {
@@ -325,6 +336,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2015 Volkswagen Golf Trendline | Heated Front Seats | 12V Outlet",
+      "vin": "3VW2A7AU6FM067267",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/b5d36536b7c2.html",
+      "year": 2015,
+      "make": "Volkswagen",
+      "model": "Golf",
+      "condition": "used",
+      "price": 14999.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2015 Volkswagen Tiguan Trendline | Heated Front Seats | Air Conditioning",
       "vin": "WVGKV7AX0FW527150",
       "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/962ef1fee213.html",
@@ -336,25 +358,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2016 Ford F-150 XLT | FX4 Off Road Package | No Accidents",
-      "vin": "1FTFW1EF0GFA40971",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/a219778d0182.html",
+      "name": "2016 Chevrolet Equinox LT | CD Player | Heated Front Seats | TOW OFF THE LOT",
+      "vin": "2GNALCEK7G1120553",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/b28698e04f6b.html",
       "year": 2016,
-      "make": "Ford",
-      "model": "F-150",
+      "make": "Chevrolet",
+      "model": "Equinox",
       "condition": "used",
-      "price": 24999.0,
+      "price": 7999.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2016 Ford F-150 XLT | Tonneau Cover | No Accidents",
-      "vin": "1FTEW1EF1GFA80116",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/a6c681f4148b.html",
+      "name": "2016 Ford Explorer Limited | Drive Modes | Twin Panel Moonroof | 1 Owner",
+      "vin": "1FM5K8F89GGB67109",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/5932e4db84b4.html",
       "year": 2016,
       "make": "Ford",
-      "model": "F-150",
+      "model": "Explorer",
       "condition": "used",
-      "price": 24900.0,
+      "price": 16999.0,
       "price_currency": "CAD"
     },
     {
@@ -413,6 +435,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2016 Toyota Tacoma Double Cab Limited | Dual Climate Control | Wireless Charging Pad",
+      "vin": "5TFHZ5BN9GX007514",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/5ad4c9c0d783.html",
+      "year": 2016,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "used",
+      "price": 29999.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2017 BMW X5 M M | Moonroof | Dual Climate Control",
       "vin": "5YMKT6C54H0U38775",
       "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/95e9ae925dc8.html",
@@ -420,40 +453,117 @@
       "make": "BMW",
       "model": "X5",
       "condition": "used",
-      "price": 36999.0,
+      "price": 35888.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Ford Escape Titanium | Intelligent Access | Twin Moonroof",
-      "vin": "1FMCU9J98HUB06859",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/d0802f869045.html",
+      "name": "2017 Ford Edge SEL | Panoramic Roof | Winter Package",
+      "vin": "2FMPK4J82HBB76607",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/5213b46db1e2.html",
       "year": 2017,
       "make": "Ford",
-      "model": "Escape",
+      "model": "Edge",
       "condition": "used",
-      "price": 12999.0,
+      "price": 14900.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2018 BMW 3 Series Sedan 330i xDrive | Moonroof | Drive Modes",
-      "vin": "WBA8D9C51JA013738",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/ec2bf677623a.html",
+      "name": "2017 Ford F-150 XLT | Drive Modes | Trailer Tow Package | 1 Owner | TOW OFF THE LOT",
+      "vin": "1FTFW1EGXHKD14002",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/c1a5bc2f87db.html",
+      "year": 2017,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 14900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2017 Hyundai Tucson SE | Drive Modes | Winter Package | Twin Panel Moonroof",
+      "vin": "KM8J3CA28HU264189",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/1fe3e1863fa9.html",
+      "year": 2017,
+      "make": "Hyundai",
+      "model": "Tucson",
+      "condition": "used",
+      "price": 9900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2017 RAM 1500 Longhorn | Navigation | Moonroof | No Accidents",
+      "vin": "1C6RR7WT9HS564356",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/48e457f1f1f0.html",
+      "year": 2017,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "used",
+      "price": 26699.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2018 Chevrolet Spark LT | Trailer Tow Hitch | Air Conditioning | No Accidents",
+      "vin": "KL8CD6SA9JC433965",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/aff502cf5229.html",
       "year": 2018,
-      "make": "BMW",
-      "model": "3 Series",
+      "make": "Chevrolet",
+      "model": "Spark",
       "condition": "used",
-      "price": 15999.0,
+      "price": 11900.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Ford F-150 XLT | Trailer Tow Package | 1 Owner | No Accidents",
-      "vin": "1FTEW1EG6JFA11342",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/c3e75a25f569.html",
+      "name": "2018 Ford F-150 XLT | Drive Modes | Trailer Tow Package | 1 Owner | No Accidents",
+      "vin": "1FTEW1EP3JKD76052",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/ee771df25754.html",
       "year": 2018,
       "make": "Ford",
       "model": "F-150",
       "condition": "used",
-      "price": 29999.0,
+      "price": 27999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2018 Ford F-150 ROUSH | Drive Modes | Trailer Tow Package | No Accidents",
+      "vin": "1FTEW1E54JKE62579",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/57af53c7ac98.html",
+      "year": 2018,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 34999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2018 Ford F-150 XLT | Tonneau Cover | Air Conditioning | 1 Owner",
+      "vin": "1FTFW1EG0JKD62839",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/bbe0b36c48bc.html",
+      "year": 2018,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 29900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2018 Land Rover Discovery 5 HSE Luxury | Drive Modes | Dual Moonroof | Low Kms",
+      "vin": "SALRT2RK2JA056184",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/407e39ed1939.html",
+      "year": 2018,
+      "make": "Land",
+      "model": "Rover Discovery 5 HSE Luxury",
+      "condition": "used",
+      "price": 19995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2018 Mazda Mazda3 Sport GS | Winter Package | 1 Owner | TOW OFF THE LOT",
+      "vin": "JM1BN1L7XJ1180513",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/5ae18ec244f0.html",
+      "year": 2018,
+      "make": "Mazda",
+      "model": "Mazda3",
+      "condition": "used",
+      "price": 11900.0,
       "price_currency": "CAD"
     },
     {
@@ -473,18 +583,18 @@
       "make": "Nissan",
       "model": "Pathfinder",
       "condition": "used",
-      "price": 15999.0,
+      "price": 12999.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2018 RAM 1500 Express | Trailer Tow Hitch | Air Conditioning",
-      "vin": "3C6RR7KT5JG149022",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/6e9d2b1788fe.html",
+      "name": "2018 Subaru Outback Premier | Moonroof | Winter Package | 1 Owner | No Accidents",
+      "vin": "4S4BSDTC7J3350978",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/fee1601fccc8.html",
       "year": 2018,
-      "make": "RAM",
-      "model": "1500",
+      "make": "Subaru",
+      "model": "Outback",
       "condition": "used",
-      "price": 27888.0,
+      "price": 13999.0,
       "price_currency": "CAD"
     },
     {
@@ -495,7 +605,7 @@
       "make": "Toyota",
       "model": "Camry Hybrid",
       "condition": "used",
-      "price": 27888.0,
+      "price": 26799.0,
       "price_currency": "CAD"
     },
     {
@@ -506,7 +616,51 @@
       "make": "Fiat",
       "model": "124 Spider Lusso",
       "condition": "used",
-      "price": 19900.0,
+      "price": 18999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Ford F-350 Super Duty XLT | Diesel | Upfitter Switches | FX4 Off Road Package",
+      "vin": "1FT8X3BTXKEF44390",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/53e839bbbb1c.html",
+      "year": 2019,
+      "make": "Ford",
+      "model": "F-350",
+      "condition": "used",
+      "price": 44999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 GMC Sierra 1500 AT4 | Moonroof | Dual Climate Control",
+      "vin": "1GTP9EED2KZ409984",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/590225a6647c.html",
+      "year": 2019,
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "condition": "used",
+      "price": 40999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Honda HR-V LX | Trailer Tow Hitch | Lane Keep Assist | No Accidents",
+      "vin": "3CZRU6H3XKM106320",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/65713b9873a3.html",
+      "year": 2019,
+      "make": "Honda",
+      "model": "HR-V",
+      "condition": "used",
+      "price": 19999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Honda HR-V LX | Heated Front Seats | Air Conditioning | No Accidents",
+      "vin": "3CZRU6H37KM106856",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/7a872f3c6cbc.html",
+      "year": 2019,
+      "make": "Honda",
+      "model": "HR-V",
+      "condition": "used",
+      "price": 17900.0,
       "price_currency": "CAD"
     },
     {
@@ -517,7 +671,7 @@
       "make": "Hyundai",
       "model": "Elantra",
       "condition": "used",
-      "price": 15900.0,
+      "price": 12499.0,
       "price_currency": "CAD"
     },
     {
@@ -532,48 +686,24 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Nissan Leaf Hatchback SV | Navigation | Winter Package | No Accidents",
-      "vin": "1N4AZ1CPXKC304162",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/4c4dd364a718.html",
-      "year": 2019,
-      "make": "Nissan",
-      "model": "Leaf",
-      "condition": "used",
-      "price": 16900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Nissan Murano SV | Moonroof | CD Player | Heated Front Seats",
-      "vin": "5N1AZ2MS6KN114460",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/5daba76716c7.html",
-      "year": 2019,
-      "make": "Nissan",
-      "model": "Murano",
-      "condition": "used",
-      "price": 17999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 RAM 1500 Classic Quad Cab Express | Winter Package | Trailer Tow Hitch",
-      "vin": "1C6RR7FGXKS701217",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/d988a0d572f3.html",
+      "name": "2019 RAM 1500 Big Horn | Moonroof | Tonneau Cover | No Accidents",
+      "vin": "1C6SRFFT4KN555064",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/3d43e8e28ecd.html",
       "year": 2019,
       "make": "RAM",
-      "model": "1500 Classic",
+      "model": "1500",
       "condition": "used",
-      "price": 22900.0,
+      "price": 25999.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Subaru Forester Touring | Moonroof | Trailer Tow Hitch",
-      "vin": "JF2SKEGC5KH528834",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/91984a06f9d6.html",
+      "name": "2019 Toyota RAV4 Limited",
+      "vin": "2T3D1RFV4KW055684",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/37eac25fff31.html",
       "year": 2019,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "used",
-      "price": 24499.0,
-      "price_currency": "CAD"
+      "make": "Toyota",
+      "model": "RAV4",
+      "condition": "used"
     },
     {
       "name": "2019 Volkswagen Jetta Sedan Comfortline | Manual | Heated Front Seats",
@@ -594,29 +724,7 @@
       "make": "Chevrolet",
       "model": "Trax",
       "condition": "used",
-      "price": 14999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Ford Escape SEL | Moonroof | Trailer Tow Package | 1 Owner",
-      "vin": "1FMCU9H95LUB88029",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/dd1d9157e2a9.html",
-      "year": 2020,
-      "make": "Ford",
-      "model": "Escape",
-      "condition": "used",
-      "price": 19999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Ford Expedition XLT | Drive Modes Trailer Tow Package | 1 Owner",
-      "vin": "1FMJU1JT0LEA78322",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/3828f14274e7.html",
-      "year": 2020,
-      "make": "Ford",
-      "model": "Expedition",
-      "condition": "used",
-      "price": 32900.0,
+      "price": 12999.0,
       "price_currency": "CAD"
     },
     {
@@ -627,40 +735,40 @@
       "make": "Ford",
       "model": "Explorer",
       "condition": "used",
-      "price": 25999.0,
+      "price": 23999.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Ford F-150 XL | Drive Modes | Trailer Tow Package",
-      "vin": "1FTEW1EPXLKE83652",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/852ffb4f1fb7.html",
+      "name": "2020 Honda CR-V Touring | Navigation | Winter Package",
+      "vin": "2HKRW2H94LH207311",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/6144fc8c5195.html",
       "year": 2020,
-      "make": "Ford",
-      "model": "F-150",
+      "make": "Honda",
+      "model": "CR-V",
       "condition": "used",
-      "price": 34999.0,
+      "price": 29900.0,
       "price_currency": "CAD"
     },
     {
       "name": "2020 Hyundai Venue Trend | Moonroof | Winter Package | 1 Owner",
       "vin": "KMHRC8A31LU019185",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/1acb0badd59e.html",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/d698ce043652.html",
       "year": 2020,
       "make": "Hyundai",
       "model": "Venue",
       "condition": "used",
-      "price": 15999.0,
+      "price": 14800.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Jeep Cherokee Altitude | Moonroof | 1 Owner | No Accidents",
-      "vin": "1C4PJMCX8LD654687",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/bd4b1667c742.html",
+      "name": "2020 Land Rover Range Rover Velar R-Dynamic S | Navigation | Moonroof | Winter Package",
+      "vin": "SALYK2FV8LA257426",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/83523e01917b.html",
       "year": 2020,
-      "make": "Jeep",
-      "model": "Cherokee",
+      "make": "Land",
+      "model": "Rover Range Rover Velar R-Dynamic S",
       "condition": "used",
-      "price": 22799.0,
+      "price": 29900.0,
       "price_currency": "CAD"
     },
     {
@@ -671,18 +779,7 @@
       "make": "Mazda",
       "model": "Mazda3",
       "condition": "used",
-      "price": 19999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Nissan Murano Platinum | Moonroof | 1 Owner | No Accidents",
-      "vin": "5N1AZ2DS0LN169360",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/ade2ae6f851e.html",
-      "year": 2020,
-      "make": "Nissan",
-      "model": "Murano",
-      "condition": "used",
-      "price": 21799.0,
+      "price": 18999.0,
       "price_currency": "CAD"
     },
     {
@@ -694,17 +791,6 @@
       "model": "RAV4",
       "condition": "used",
       "price": 31799.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Chevrolet Colorado Z71 | Heated Front Seats | Trailer Hitch | 1 Owner",
-      "vin": "1GCGTDEN6M1198102",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/81409713fc27.html",
-      "year": 2021,
-      "make": "Chevrolet",
-      "model": "Colorado",
-      "condition": "used",
-      "price": 34699.0,
       "price_currency": "CAD"
     },
     {
@@ -730,25 +816,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Chevrolet Silverado 3500 High Country | Nav | Winter Pkg | No Accidents",
-      "vin": "1GC4YVE7XNF352228",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/cab177a0c896.html",
-      "year": 2022,
-      "make": "Chevrolet",
-      "model": "Silverado 3500",
+      "name": "2021 Ford Mustang Mach-E PREMIUM | Electric | Drive Modes | 1 Owner | No Accidents",
+      "vin": "3FMTK3SU9MMA55702",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/6936f730e461.html",
+      "year": 2021,
+      "make": "Ford",
+      "model": "Mustang Mach-E",
       "condition": "used",
-      "price": 72999.0,
+      "price": 29999.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Ford Bronco Sport Badlands | Drive Modes | Premium Package",
-      "vin": "3FMCR9D99NRD63237",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/bbda828dc909.html",
-      "year": 2022,
-      "make": "Ford",
-      "model": "Bronco Sport",
+      "name": "2021 RAM 1500 Sport | 4X4 | Moonroof",
+      "vin": "1C6SRFVT0MN659880",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/0bc361b185f7.html",
+      "year": 2021,
+      "make": "RAM",
+      "model": "1500",
       "condition": "used",
-      "price": 28888.0,
+      "price": 41900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Chevrolet Silverado 1500 LTD LT | Winter Package | Trailer Tow Hitch | 1 Owner",
+      "vin": "1GCUYDET7NZ173425",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/c8dc274335fc.html",
+      "year": 2022,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "used",
+      "price": 33999.0,
       "price_currency": "CAD"
     },
     {
@@ -759,7 +856,7 @@
       "make": "Ford",
       "model": "Bronco",
       "condition": "used",
-      "price": 49999.0,
+      "price": 45699.0,
       "price_currency": "CAD"
     },
     {
@@ -774,17 +871,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Ford Escape Hybrid SEL Hybrid | Drive Modes | 1 Owner | No Accidents",
-      "vin": "1FMCU9CZ8NUB47503",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/6692d55b9770.html",
-      "year": 2022,
-      "make": "Ford",
-      "model": "Escape Hybrid",
-      "condition": "used",
-      "price": 22799.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2022 Ford Explorer ST | Drive Modes | 1 Owner | No Accidents",
       "vin": "1FM5K8GC3NGA56619",
       "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/e18fbdd38816.html",
@@ -793,28 +879,6 @@
       "model": "Explorer",
       "condition": "used",
       "price": 38888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Ford F-150 XLT | Trailer Tow Hitch | Remote Entry | Low Kms",
-      "vin": "1FTEW1EB0NFA74561",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/2715545db27d.html",
-      "year": 2022,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 37888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Ford F-150 XLT | Trailer Tow Package | Remote Keyless Entry",
-      "vin": "1FTFW1E51NKE70021",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/258f79fc5b68.html",
-      "year": 2022,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 35999.0,
       "price_currency": "CAD"
     },
     {
@@ -862,39 +926,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Lincoln Corsair Reserve | Drive Modes | Winter Package | 1 Owner",
-      "vin": "5LMCJ2D9XNUL08137",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/a76f476ce537.html",
-      "year": 2022,
-      "make": "Lincoln",
-      "model": "Corsair",
-      "condition": "used",
-      "price": 26999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Lincoln Corsair Reserve | Panoramic Moonroof | Remote Entry",
-      "vin": "5LMCJ2D94NUL08053",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/21042047b4f3.html",
-      "year": 2022,
-      "make": "Lincoln",
-      "model": "Corsair",
-      "condition": "used",
-      "price": 26999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Lincoln Nautilus Reserve | Drive Modes | Blind Spot Monitor",
-      "vin": "2LMPJ8K92NBL18861",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/f69c572f09e8.html",
-      "year": 2022,
-      "make": "Lincoln",
-      "model": "Nautilus",
-      "condition": "used",
-      "price": 37499.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2022 Porsche Macan AWD | MOONROOF | HEATED/COOLED FRONT SEATS",
       "vin": "WP1AA2A54NLB02753",
       "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/797c9d5a8abf.html",
@@ -906,14 +937,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 RAM 1500 Sport | Navigation | Winter Package | No Accidents",
-      "vin": "1C6SRFVT0NN209292",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/2f3d848b2624.html",
+      "name": "2022 RAM 1500 Classic Crew Cab Express | Tonneau Cover | Trailer Tow Hitch | 1 Owner | No Accidents",
+      "vin": "3C6RR7KT3NG301224",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/a29af987a133.html",
       "year": 2022,
       "make": "RAM",
-      "model": "1500",
+      "model": "1500 Classic",
       "condition": "used",
-      "price": 37036.0,
+      "price": 34999.0,
       "price_currency": "CAD"
     },
     {
@@ -928,17 +959,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Ford Bronco Sport Badlands | Trailer Tow Pkg | 1 Owner | No Accident",
-      "vin": "3FMCR9D95PRD34434",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/514e6c9d99de.html",
-      "year": 2023,
-      "make": "Ford",
-      "model": "Bronco Sport",
-      "condition": "used",
-      "price": 34299.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 Ford Bronco Sport Big Bend | Drive Modes | Remote Vehicle Start",
       "vin": "3FMCR9B62PRD94535",
       "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/8870d90c8f94.html",
@@ -947,17 +967,6 @@
       "model": "Bronco Sport",
       "condition": "used",
       "price": 25500.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Ford Bronco Sport Big Bend | Drive Modes | 1 Owner | No Accidents",
-      "vin": "3FMCR9B6XPRE12392",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/1cee6e7a9ac5.html",
-      "year": 2023,
-      "make": "Ford",
-      "model": "Bronco Sport",
-      "condition": "used",
-      "price": 27999.0,
       "price_currency": "CAD"
     },
     {
@@ -972,69 +981,78 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Ford F-150 Lightning Platinum | Electric | 1 Owner | No Accidents",
-      "vin": "1FT6W1EVXPWG04469",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/52672b8187a7.html",
-      "year": 2023,
-      "make": "Ford",
-      "model": "F-150 Lightning",
-      "condition": "used",
-      "price": 73999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Ford F-150 XLT | XTR Package | Trailer Tow Package",
-      "vin": "1FTEW1EP3PKF49769",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/36e1e1b7d028.html",
+      "name": "2023 Ford F-150 XLT | Drive Modes | Blind Spot Monitoring",
+      "vin": "1FTFW1E87PKE16834",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/ab982d22a3bc.html",
       "year": 2023,
       "make": "Ford",
       "model": "F-150",
       "condition": "used",
-      "price": 38799.0,
+      "price": 41999.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Hyundai IONIQ 6 Preferred | Navigation | Winter Package | 1 Owner",
-      "vin": "KMHM34AC5PA030362",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/feac13a4ee25.html",
+      "name": "2023 Honda CR-V Hybrid Touring | Hybrid | Moonroof | Drive Modes | Dual Climate Control",
+      "vin": "2HKRS6H95PH204071",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/9b8da7479b91.html",
       "year": 2023,
-      "make": "Hyundai",
-      "model": "IONIQ 6",
+      "make": "Honda",
+      "model": "CR-V",
       "condition": "used",
-      "price": 30888.0,
+      "price": 33900.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Porsche 911 Carrera 4 GTS Cabriolet Carrera 4 GTS | Navigation | Drive Modes",
-      "vin": "WP0CB2A9XPS247945",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/9e2197933347.html",
+      "name": "2023 Toyota Highlander LE | Auto Hold | Drive Modes | Dual Climate Control",
+      "vin": "5TDKDRBH3PS514422",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/857f6ea61f38.html",
       "year": 2023,
-      "make": "Porsche",
-      "model": "911",
+      "make": "Toyota",
+      "model": "Highlander",
       "condition": "used",
-      "price": 209888.0,
+      "price": 33999.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2023 RAM ProMaster Cargo Van Privacy Wall | Trailer Tow Hitch",
-      "vin": "3C6LRVCG6PE569002",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/87d951ef07f0.html",
+      "name": "2023 Toyota RAV4 Hybrid XLE",
+      "vin": "2T3RWRFV4PW176181",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/24b508cab0a3.html",
       "year": 2023,
-      "make": "RAM",
-      "model": "ProMaster",
-      "condition": "used",
-      "price": 36999.0,
-      "price_currency": "CAD"
+      "make": "Toyota",
+      "model": "RAV4 Hybrid",
+      "condition": "used"
     },
     {
-      "name": "2024 Chevrolet Trax LT | Trailer Tow Hitch | Winter Package | 1 Owner",
-      "vin": "KL77LHE26RC034676",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/c533cf14cbd9.html",
+      "name": "2024 Ford Bronco Sport Outer Banks",
+      "vin": "3FMCR9C68RRE64783",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/b954c9e3b6c8.html",
       "year": 2024,
-      "make": "Chevrolet",
-      "model": "Trax",
+      "make": "Ford",
+      "model": "Bronco Sport",
       "condition": "used",
-      "price": 20799.0,
+      "price": 31999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Ford Bronco Badlands | Sasquatch Package | 1 Owner | No Accidents",
+      "vin": "1FMDE9APXRLA35297",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/c34c708cbf75.html",
+      "year": 2024,
+      "make": "Ford",
+      "model": "Bronco",
+      "condition": "used",
+      "price": 54900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Ford Escape Plug-in Hybrid PHEV | Drive Modes | 1 Owner | Low Kms | No Accidents",
+      "vin": "1FMCU0E14RUB40606",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/d4ca70d668b0.html",
+      "year": 2024,
+      "make": "Ford",
+      "model": "Escape Plug-in Hybrid PHEV",
+      "condition": "used",
+      "price": 29900.0,
       "price_currency": "CAD"
     },
     {
@@ -1049,14 +1067,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Ford F-150 STX | Drive Modes | Black Appearance Package",
-      "vin": "1FTEW2LP9RKE59392",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/fd0bb78e30d2.html",
+      "name": "2024 Ford F-150 Lariat | Drive Modes | Tow/Haul Package | 1 Owner | No Accidents",
+      "vin": "1FTFW5LD2RFB33051",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/f17601d00b19.html",
       "year": 2024,
       "make": "Ford",
       "model": "F-150",
       "condition": "used",
-      "price": 46999.0,
+      "price": 62999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Ford F-150 XLT | Drive Modes | 1 Owner | Low Kms | No Accidents",
+      "vin": "1FTFW3L8XRKD32332",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/be1519848e97.html",
+      "year": 2024,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 49999.0,
       "price_currency": "CAD"
     },
     {
@@ -1090,28 +1119,6 @@
       "model": "Eclipse Cross",
       "condition": "used",
       "price": 27674.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 RAM 3500 Laramie | Canopy | Moonroof |1 Owner | No Accident",
-      "vin": "3C63R3EL9RG318349",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/98b6bc6cc8a7.html",
-      "year": 2024,
-      "make": "RAM",
-      "model": "3500",
-      "condition": "used",
-      "price": 71799.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Subaru Crosstrek Onyx | AWD | Heated Front Seats",
-      "vin": "JF2GUHFC7RH212686",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/7e9778847427.html",
-      "year": 2024,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "used",
-      "price": 30649.0,
       "price_currency": "CAD"
     },
     {
@@ -1200,6 +1207,39 @@
       "model": "Eclipse Cross",
       "condition": "used",
       "price": 27999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Ford F-150 Raptor R",
+      "vin": "1FTFW1RJ1TFB80679",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/92c141aa16b7.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 194999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Ford F-150 Tremor | Drive Modes | 1 Owner | Low Kms | No Accidents",
+      "vin": "1FTFW4L89TFA46705",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/c0a54fda76f7.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 79900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Ford F-350 Super Duty TREMOR LARIAT",
+      "vin": "1FT8W3BM8TEC81264",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/66c11a2b9bcb.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "F-350",
+      "condition": "used",
+      "price": 104900.0,
       "price_currency": "CAD"
     },
     {
@@ -4698,17 +4738,6 @@
       "model": "Transit Cargo",
       "condition": "new",
       "price": 72188.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Toyota Prius Plug-In Hybrid SE | Drive Modes | Winter Package | No Accidents",
-      "vin": "JTDACACU2T3058887",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/0ef4cff92c0b.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Prius Prime",
-      "condition": "used",
-      "price": 36599.0,
       "price_currency": "CAD"
     },
     {
