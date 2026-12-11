@@ -1,7 +1,7 @@
 {
   "dealership": "Island Ford",
-  "generated_at": "2026-12-10T17:23:04",
-  "vehicle_count": 591,
+  "generated_at": "2026-12-10T23:30:20",
+  "vehicle_count": 590,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -69,17 +69,6 @@
       "model": "Prius Hybrid",
       "condition": "used",
       "price": 2799.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2007 Nissan Titan Crew Cab XE | A/C | Trailer Tow Hitch | TOW OFF THE LOT",
-      "vin": "1N6AA07BX7N235802",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/4b013acee865.html",
-      "year": 2007,
-      "make": "Nissan",
-      "model": "Titan",
-      "condition": "used",
-      "price": 4999.0,
       "price_currency": "CAD"
     },
     {
@@ -157,6 +146,17 @@
       "model": "Rover Range Rover SC Autobiography",
       "condition": "used",
       "price": 11900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2013 Ford Explorer Sport",
+      "vin": "1FM5K8GTXDGC02836",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/b6278c9a85b6.html",
+      "year": 2013,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "used",
+      "price": 7999.0,
       "price_currency": "CAD"
     },
     {
@@ -245,17 +245,6 @@
       "model": "1500",
       "condition": "used",
       "price": 16499.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2014 RAM 1500 ST | Air Conditioning | TOW OFF THE LOT",
-      "vin": "1C6RR7FT1ES111683",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/d7507109ecc6.html",
-      "year": 2014,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "used",
-      "price": 12499.0,
       "price_currency": "CAD"
     },
     {
@@ -567,13 +556,15 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Nissan Leaf Hatchback SV",
+      "name": "2018 Nissan Leaf Hatchback SV | Electric | Navigation | No Accidents",
       "vin": "1N4AZ1CP5JC308621",
       "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/used/18a59ce8074e.html",
       "year": 2018,
       "make": "Nissan",
       "model": "Leaf",
-      "condition": "used"
+      "condition": "used",
+      "price": 13999.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2018 Nissan Pathfinder SL | Moonroof | Navigation | No Accidents",
@@ -790,7 +781,7 @@
       "make": "Toyota",
       "model": "RAV4",
       "condition": "used",
-      "price": 31799.0,
+      "price": 28888.0,
       "price_currency": "CAD"
     },
     {
@@ -867,7 +858,7 @@
       "make": "Ford",
       "model": "EcoSport",
       "condition": "used",
-      "price": 19799.0,
+      "price": 19999.0,
       "price_currency": "CAD"
     },
     {
@@ -878,7 +869,7 @@
       "make": "Ford",
       "model": "Explorer",
       "condition": "used",
-      "price": 38888.0,
+      "price": 34999.0,
       "price_currency": "CAD"
     },
     {
@@ -900,7 +891,7 @@
       "make": "Ford",
       "model": "F-350",
       "condition": "used",
-      "price": 67900.0,
+      "price": 62999.0,
       "price_currency": "CAD"
     },
     {
@@ -911,7 +902,7 @@
       "make": "Jeep",
       "model": "Grand Wagoneer",
       "condition": "used",
-      "price": 57499.0,
+      "price": 51999.0,
       "price_currency": "CAD"
     },
     {
@@ -933,7 +924,7 @@
       "make": "Porsche",
       "model": "Macan AWD",
       "condition": "used",
-      "price": 45888.0,
+      "price": 42999.0,
       "price_currency": "CAD"
     },
     {
@@ -955,7 +946,7 @@
       "make": "Tesla",
       "model": "Model 3",
       "condition": "used",
-      "price": 38900.0,
+      "price": 35888.0,
       "price_currency": "CAD"
     },
     {
@@ -966,7 +957,7 @@
       "make": "Ford",
       "model": "Bronco Sport",
       "condition": "used",
-      "price": 25500.0,
+      "price": 24799.0,
       "price_currency": "CAD"
     },
     {
@@ -977,7 +968,7 @@
       "make": "Ford",
       "model": "Bronco",
       "condition": "used",
-      "price": 39999.0,
+      "price": 38999.0,
       "price_currency": "CAD"
     },
     {
@@ -1063,7 +1054,7 @@
       "make": "Ford",
       "model": "F-150",
       "condition": "used",
-      "price": 46443.0,
+      "price": 45999.0,
       "price_currency": "CAD"
     },
     {
@@ -1096,7 +1087,7 @@
       "make": "GMC",
       "model": "Sierra 3500HD",
       "condition": "used",
-      "price": 86999.0,
+      "price": 84999.0,
       "price_currency": "CAD"
     },
     {
@@ -1195,7 +1186,7 @@
       "make": "Kia",
       "model": "Sportage",
       "condition": "used",
-      "price": 29999.0,
+      "price": 28799.0,
       "price_currency": "CAD"
     },
     {
@@ -1206,7 +1197,7 @@
       "make": "Mitsubishi",
       "model": "Eclipse Cross",
       "condition": "used",
-      "price": 27999.0,
+      "price": 27499.0,
       "price_currency": "CAD"
     },
     {
