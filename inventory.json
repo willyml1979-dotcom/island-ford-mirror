@@ -1,7 +1,7 @@
 {
   "dealership": "Island Ford",
-  "generated_at": "2026-12-10T00:23:30",
-  "vehicle_count": 463,
+  "generated_at": "2026-12-10T17:23:04",
+  "vehicle_count": 591,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -1573,17 +1573,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford Bronco Base | 4X4 | 2 Door | Hard Top | Drive Modes",
-      "vin": "1FMDE6AH1TLA61852",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/99602b94a3f5.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Bronco",
-      "condition": "new",
-      "price": 68999.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Ford Bronco Big Bend | 4x4 | 4 Door | Hard Top | Remote Start",
       "vin": "1FMDE7BH2TLA63615",
       "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/e58038b9c5ba.html",
@@ -1628,17 +1617,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford Bronco Raptor | 4X4 | 374A  | BLACK APPERENCE PKG",
-      "vin": "1FMEE0RR2TLB13021",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/cf267a68f935.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Bronco",
-      "condition": "new",
-      "price": 120292.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Ford Bronco Raptor | 4X4 | 374A | KEYLESS ENTRY KEYPAD",
       "vin": "1FMEE0RR4TLB13778",
       "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/5f4f24710345.html",
@@ -1669,17 +1647,6 @@
       "model": "Bronco",
       "condition": "new",
       "price": 71457.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford Bronco Big Bend | 4X4 | 4 Door | Black Diamond Package",
-      "vin": "1FMEE7BH9TLB19540",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/d9a782a9671d.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Bronco",
-      "condition": "new",
-      "price": 72057.0,
       "price_currency": "CAD"
     },
     {
@@ -1760,14 +1727,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford Expedition Max Platinum Max | 4x4 | 8 Seater | Drive Modes",
-      "vin": "1FMJK1MG1TEA11619",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/a221996bd163.html",
+      "name": "2026 Ford Bronco Badlands",
+      "vin": "1FMDE9AH8TLB26925",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/55f1e36a6158.html",
       "year": 2026,
       "make": "Ford",
-      "model": "Expedition",
+      "model": "Bronco",
       "condition": "new",
-      "price": 116950.0,
+      "price": 71160.0,
       "price_currency": "CAD"
     },
     {
@@ -1848,17 +1815,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford Explorer Active | 4WD | Seats 6 | Navigation | Winter Pkg",
-      "vin": "1FMUK8DH7TGC07387",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/ac2d6ee870ef.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Explorer",
-      "condition": "new",
-      "price": 54628.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Ford F-150 XLT | 145 | 302A | Hybrid | FX4 Off Road Package",
       "vin": "1FTFW3LD6TFA09991",
       "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/50c3a4720054.html",
@@ -1892,17 +1848,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford F-150 XLT | 145 | 302A | Bed Utility Package",
-      "vin": "1FTEW3LP4TFA51887",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/6192624ae49e.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "new",
-      "price": 66420.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Ford F-150 STX | 145 | 201A | Mobile Office Package",
       "vin": "1FTFW2L81TKD30924",
       "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/a1b052f21c50.html",
@@ -1921,7 +1866,7 @@
       "make": "Ford",
       "model": "F-150 DEMO",
       "condition": "new",
-      "price": 72985.0,
+      "price": 66985.0,
       "price_currency": "CAD"
     },
     {
@@ -2046,17 +1991,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford F-150 XLT | 157 | 302A | Black Appearance Package",
-      "vin": "1FTFW3L8XTKD59702",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/21ecfb4e3905.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "new",
-      "price": 74423.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Ford F-150 XLT | 145 | Hybrid | Black Appearance Package",
       "vin": "1FTFW3LD8TFA34083",
       "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/898f529dce8e.html",
@@ -2064,7 +1998,7 @@
       "make": "Ford",
       "model": "F-150",
       "condition": "new",
-      "price": 74943.0,
+      "price": 72943.0,
       "price_currency": "CAD"
     },
     {
@@ -2164,17 +2098,6 @@
       "model": "F-150",
       "condition": "new",
       "price": 79972.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford F-150 Tremor | 145 | 402B | Navigation",
-      "vin": "1FTFW4L86TFB48804",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/1fda4a737572.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "new",
-      "price": 79217.0,
       "price_currency": "CAD"
     },
     {
@@ -2351,17 +2274,6 @@
       "model": "F-150",
       "condition": "new",
       "price": 70823.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford F-150 Tremor |  Twin Panel Moonroof |  145",
-      "vin": "1FTFW4L84TFB61132",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/3714ad31fac9.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "new",
-      "price": 85293.0,
       "price_currency": "CAD"
     },
     {
@@ -2640,17 +2552,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford F-150 KING RANCH | 601A | 145 | TWIN PNAEL MOONROOF",
-      "vin": "1FTFW6L83TFB76555",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/1f0590a220a7.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "new",
-      "price": 104530.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Ford F-150 KING RANCH | 601A | 145 | FX4 OFF ROAD PKG",
       "vin": "1FTFW6L83TFB76278",
       "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/d4cfd4eadcf0.html",
@@ -2670,17 +2571,6 @@
       "model": "F-150",
       "condition": "new",
       "price": 64999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford F-150 Raptor | 145 | 801A | TWIN PANEL MOONROOF",
-      "vin": "1FTFW1RG0TFB86493",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/2abccbf8a6c3.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "new",
-      "price": 117367.0,
       "price_currency": "CAD"
     },
     {
@@ -2706,28 +2596,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford F-150 XLT  | 145 | 301A | BLACK APPERANCE PKG",
-      "vin": "1FTEW3LP3TFB98346",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/7b57e33edf47.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "new",
-      "price": 56293.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford F-150 ",
-      "vin": "1FTFW5L81TFA77548",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/c259e5fcca04.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "new",
-      "price": 88458.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Ford F-150 XLT | 145 | Drive Modes | Black Appearance Package",
       "vin": "1FTEW3LP3TFC18868",
       "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/46e54e57567d.html",
@@ -2736,17 +2604,6 @@
       "model": "F-150",
       "condition": "new",
       "price": 66878.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford F-150 XL | 157 | Drive Modes | Tow/Haul Package",
-      "vin": "1FTFW1L87TKF19068",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/ca8b2a89ab7c.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "new",
-      "price": 71678.0,
       "price_currency": "CAD"
     },
     {
@@ -2769,17 +2626,6 @@
       "model": "F-150",
       "condition": "new",
       "price": 68678.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford F-150 XL | 157 | Drive Modes | Tow/Haul Package",
-      "vin": "1FTFW1L83TKF21660",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/4ed97250c90d.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "new",
-      "price": 71678.0,
       "price_currency": "CAD"
     },
     {
@@ -2860,17 +2706,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford F-150 XL | 157 | Drive Modes | Tow/Haul Package",
-      "vin": "1FTFW1L89TKF16978",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/219188556ec2.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "new",
-      "price": 71678.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Ford F-150 XLT | 145 | Drive Modes | Black Appearance Package",
       "vin": "1FTEW3LP0TFC18858",
       "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/82f2955f5335.html",
@@ -2926,28 +2761,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford F-150 XLT | 145 | Blk Appearance Pkg | FX4 Off Road Pkg",
-      "vin": "1FTFW3L52TKF48270",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/5ec3e450e897.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "new",
-      "price": 69883.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford F-150 XLT | 157 | FX4 Off Road Package | Tow/Haul Pkg",
-      "vin": "1FTFW3L89TKF40225",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/e16a6a06c27c.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "new",
-      "price": 70367.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Ford F-150 XLT | 302A | BLACK APPEARENCE PKG",
       "vin": "1FTFW3L81TKE98066",
       "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/8fbee64f74bb.html",
@@ -2956,17 +2769,6 @@
       "model": "F-150",
       "condition": "new",
       "price": 67478.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford F-150 XLT | 157 | Drive Modes | Black Appearance Package",
-      "vin": "1FTFW3L80TFC49850",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/9fee4c0ad200.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "new",
-      "price": 60688.0,
       "price_currency": "CAD"
     },
     {
@@ -3000,17 +2802,6 @@
       "model": "F-150",
       "condition": "new",
       "price": 102417.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford F-150 LARIAT | 145 | Hybrid | Tow/Haul Pkg | Drive Modes",
-      "vin": "1FTFW5LDXTFC47452",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/05417f79eff9.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "new",
-      "price": 95243.0,
       "price_currency": "CAD"
     },
     {
@@ -3256,17 +3047,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford Maverick XLT | 301A | AWD | MOONROOF",
-      "vin": "3FTTW8J31TRB27914",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/0b8d81e92ad8.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Maverick",
-      "condition": "new",
-      "price": 50742.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Ford Maverick Tremor | 602A | AWD | MOONROOF",
       "vin": "3FTTW8NA4TRB30055",
       "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/1be32f28d663.html",
@@ -3279,17 +3059,6 @@
     },
     {
       "name": "2026 Ford Maverick XLT AWD SuperCrew",
-      "vin": "3FTTW8J33TRA96164",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/fbc0ed695dc9.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Maverick",
-      "condition": "new",
-      "price": 44895.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford Maverick XLT AWD SuperCrew",
       "vin": "3FTTW8J39TRB64810",
       "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/70fdd7006ab2.html",
       "year": 2026,
@@ -3297,17 +3066,6 @@
       "model": "Maverick",
       "condition": "new",
       "price": 49862.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford Maverick XLT | AWD | 301A | XLT LUXURY PKG",
-      "vin": "3FTTW8J3XTRB63066",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/c2f45eb6cfe2.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Maverick",
-      "condition": "new",
-      "price": 49313.0,
       "price_currency": "CAD"
     },
     {
@@ -3344,17 +3102,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford Maverick LARIAT  | AWD | 501A | MOONROOF",
-      "vin": "3FTTW8S37TRB71902",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/b4e7887ae38c.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Maverick",
-      "condition": "new",
-      "price": 55293.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Ford Maverick XL | AWD | 101A | 4K TOW PKG",
       "vin": "3FTTW8B30TRB71630",
       "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/1294ab7697cb.html",
@@ -3377,17 +3124,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford Maverick XLT |  AWD | 301A | TOW PKG",
-      "vin": "3FTTW8J37TRB71903",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/42c82b25e8fb.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Maverick",
-      "condition": "new",
-      "price": 49562.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Ford Maverick XLT | AWD | 301A | 4K TOW PKG",
       "vin": "3FTTW8J36TRB71729",
       "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/c1374c859cf6.html",
@@ -3399,25 +3135,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford Maverick LARIAT AWD SuperCrew",
-      "vin": "3FTTW8S35TRB42866",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/3ea86c9e3948.html",
+      "name": "2026 Ford Maverick Tremor",
+      "vin": "3FTTW8NA1TRA80747",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/79ce56446673.html",
       "year": 2026,
       "make": "Ford",
       "model": "Maverick",
       "condition": "new",
-      "price": 50620.0,
+      "price": 50045.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford Maverick XLT | Hybrid | AWD | Drive Modes | 4K Tow Package",
-      "vin": "3FTTW8J39TRB29250",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/49f843f2a9c6.html",
+      "name": "2026 Ford Maverick LARIAT",
+      "vin": "3FTTW8S36TRB56694",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/558dc8c5c883.html",
       "year": 2026,
       "make": "Ford",
       "model": "Maverick",
       "condition": "new",
-      "price": 45945.0,
+      "price": 50894.0,
       "price_currency": "CAD"
     },
     {
@@ -3575,28 +3311,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford Mustang Mach-E Premium | AWD | Electric | 73 Kwh | Drive Modes",
-      "vin": "3FMTK3S50TMA18397",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/5e88a0b59c19.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Mustang Mach-E",
-      "condition": "new",
-      "price": 44133.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford Mustang Mach-E Premium | AWD | Electric | 88 Kwh | Drive Modes",
-      "vin": "3FMTK3SU7TMA18128",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/c9d0906f6994.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Mustang Mach-E",
-      "condition": "new",
-      "price": 49133.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Ford Mustang Mach-E Premium | AWD | Electric | 88 Kwh | Navigation",
       "vin": "3FMTK3SUXTMA17796",
       "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/8b5be020b4b6.html",
@@ -3605,17 +3319,6 @@
       "model": "Mustang Mach-E",
       "condition": "new",
       "price": 49933.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford Mustang Mach-E Premium | AWD | Electric | 88 Kwh  | DEMO",
-      "vin": "3FMTK3SUXTMA17345",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/fdaad30b2d42.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Mustang Mach-E",
-      "condition": "new",
-      "price": 52183.0,
       "price_currency": "CAD"
     },
     {
@@ -3630,50 +3333,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford Mustang Mach-E Premium | AWD | Electric | 88 Kwh | Navigation",
-      "vin": "3FMTK3SU1TMA18948",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/2c33d0797d02.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Mustang Mach-E",
-      "condition": "new",
-      "price": 49933.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford Mustang Mach-E Premium | AWD | Electric | 88 Kwh | Drive Modes",
-      "vin": "3FMTK3SU6TMA20291",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/9698679b89a0.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Mustang Mach-E",
-      "condition": "new",
-      "price": 48988.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford Mustang Mach-E Select | 100A | AWD | 73KWH STD RANGE",
-      "vin": "3FMTK1S50TMA20400",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/a9770fa5d33b.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Mustang Mach-E",
-      "condition": "new",
-      "price": 43558.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford Mustang Mach-E Premium | 300A | AWD | 88KWH EXT RANGE",
-      "vin": "3FMTK3SUXTMA21637",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/57f9e08c1af2.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Mustang Mach-E",
-      "condition": "new",
-      "price": 50988.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Ford Mustang Mach-E Premium | AWD | Electric | 88 Kwh | Drive Modes",
       "vin": "3FMTK3SU4TMA21259",
       "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/9c424aeba37b.html",
@@ -3682,17 +3341,6 @@
       "model": "Mustang Mach-E",
       "condition": "new",
       "price": 51287.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford Mustang Mach-E Premium | AWD | Electric | 88 Kwh | Technology Pkg",
-      "vin": "3FMTK3SU6TMA21568",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/3c2a04665e82.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Mustang Mach-E",
-      "condition": "new",
-      "price": 52083.0,
       "price_currency": "CAD"
     },
     {
@@ -3784,28 +3432,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford Mustang Mach-E Select | AWD | Electric | 73 Kwh | Winter Package",
-      "vin": "3FMTK1S59TMA24297",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/09c9375a6885.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Mustang Mach-E",
-      "condition": "new",
-      "price": 43788.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford Mustang Mach-E Select | AWD | Electric | 73 Kwh | Winter Package",
-      "vin": "3FMTK1S51TMA24777",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/b09420bcf90c.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Mustang Mach-E",
-      "condition": "new",
-      "price": 44338.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Ford Mustang Mach-E Select | AWD | Electric | 88 Kwh | Winter Package",
       "vin": "3FMTK1SU6TMA26810",
       "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/db0923ce6c1b.html",
@@ -3814,17 +3440,6 @@
       "model": "Mustang Mach-E",
       "condition": "new",
       "price": 45999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford Mustang Mach-E Premium | AWD | Electric | 88 Kwh | Drive Modes",
-      "vin": "3FMTK3SU7TMA25693",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/2f27124a25b0.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Mustang Mach-E",
-      "condition": "new",
-      "price": 52778.0,
       "price_currency": "CAD"
     },
     {
@@ -3894,17 +3509,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford Mustang Mach-E Premium | AWD | Electric | 88 Kwh | Drive Modes",
-      "vin": "3FMTK3SU7TMA24401",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/3ed17dc413f6.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Mustang Mach-E",
-      "condition": "new",
-      "price": 52633.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Ford Mustang Mach-E Select | AWD | Electric | 73 Kwh | Drive Modes",
       "vin": "3FMTK1S53TMA23646",
       "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/10a8a133c840.html",
@@ -3913,17 +3517,6 @@
       "model": "Mustang Mach-E",
       "condition": "new",
       "price": 45858.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford Mustang Mach-E Premium | AWD | Electric | 88 Kwh | Drive Modes",
-      "vin": "3FMTK3SU8TMA24701",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/04f74bc9da0c.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Mustang Mach-E",
-      "condition": "new",
-      "price": 52283.0,
       "price_currency": "CAD"
     },
     {
@@ -3979,17 +3572,6 @@
       "model": "Mustang Mach-E",
       "condition": "new",
       "price": 47633.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford Mustang Mach-E Premium | AWD | Electric | 88 Kwh | Drive Modes",
-      "vin": "3FMTK3SUXTMA29978",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/521e87fa7e98.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Mustang Mach-E",
-      "condition": "new",
-      "price": 52633.0,
       "price_currency": "CAD"
     },
     {
@@ -4103,17 +3685,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford Mustang Mach-E Premium | AWD | Electric | 88 Kwh | Drive Modes",
-      "vin": "3FMTK3SUXTMA24246",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/7b9b191375e8.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Mustang Mach-E",
-      "condition": "new",
-      "price": 51988.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Ford Mustang Mach-E Select | AWD | Electric | 73 Kwh | Drive Modes",
       "vin": "3FMTK1S5XTMA23434",
       "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/43aab1b48cf2.html",
@@ -4122,17 +3693,6 @@
       "model": "Mustang Mach-E",
       "condition": "new",
       "price": 44338.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford Mustang Mach-E Premium | AWD | Electric | 88 Kwh | Drive Modes",
-      "vin": "3FMTK3SU6TMA30478",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/3cf19ace9cce.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Mustang Mach-E",
-      "condition": "new",
-      "price": 52633.0,
       "price_currency": "CAD"
     },
     {
@@ -4181,17 +3741,6 @@
     },
     {
       "name": "2026 Ford Mustang Mach-E Premium | AWD | Electric | 88 Kwh | Drive Modes",
-      "vin": "3FMTK3SU0TMA23753",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/03a413f623df.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Mustang Mach-E",
-      "condition": "new",
-      "price": 51988.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford Mustang Mach-E Premium | AWD | Electric | 88 Kwh | Drive Modes",
       "vin": "3FMTK3SU4TMA24565",
       "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/ccd246ead26b.html",
       "year": 2026,
@@ -4210,17 +3759,6 @@
       "model": "Mustang Mach-E",
       "condition": "new",
       "price": 45138.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford Mustang Mach-E Premium | AWD | Electric | 88 Kwh | Drive Modes",
-      "vin": "3FMTK3SU0TMA24448",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/083b58644935.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Mustang Mach-E",
-      "condition": "new",
-      "price": 51988.0,
       "price_currency": "CAD"
     },
     {
@@ -4455,17 +3993,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford Ranger XLT | 128 | 300A | Technology Pkg | Navigation",
-      "vin": "1FTER4HH3TLE14485",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/8f9ceb0a8472.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Ranger",
-      "condition": "new",
-      "price": 49172.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Ford Ranger LARIAT | 128 | 500A | Black Appearance Pkg.",
       "vin": "1FTER4KP3TLE16334",
       "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/c786f91160fc.html",
@@ -4565,28 +4092,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford Ranger LARIAT | 128 | 500A | Sport Appearance Package",
-      "vin": "1FTER4KP2TLE31746",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/d4d4b9e5c1a1.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Ranger",
-      "condition": "new",
-      "price": 60633.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford Ranger XL | 128 | 100A | STX Appearance Package",
-      "vin": "1FTER4PH0TLE34128",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/3adfab4e0937.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Ranger",
-      "condition": "new",
-      "price": 44562.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Ford Ranger XLT | 4X4 | 301A | BLACK APPERENCE PKG",
       "vin": "1FTER4HH7TLE44556",
       "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/de1f12f5725e.html",
@@ -4628,28 +4133,6 @@
       "model": "Ranger",
       "condition": "new",
       "price": 53298.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford Ranger XL | 4WD | 100A | TOW PKG",
-      "vin": "1FTER4PHXTLE63362",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/4c304d6eccf2.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Ranger",
-      "condition": "new",
-      "price": 43963.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford Ranger XL | 4WD | 100A | STX APPEARENCE PKG",
-      "vin": "1FTER4PH3TLE62876",
-      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/604aa70c365d.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Ranger",
-      "condition": "new",
-      "price": 44913.0,
       "price_currency": "CAD"
     },
     {
@@ -4851,6 +4334,567 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Ford Bronco Sport Big Bend | 200A | COLD WEATHER PKG",
+      "vin": "3FMCR9BN5VRE44672",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/5a37cd5cb4e6.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 40058.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sport Big Bend | 200A | 4X4 | COLD WEATHER PKG",
+      "vin": "3FMCR9BNXVRE41802",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/e55a8de11338.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 39258.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sport Big Bend | 4X4 | 200A | BLACK APPEARENCE PKG",
+      "vin": "3FMCR9BN8VRE37781",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/d66350193e18.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 43123.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sport Big Bend",
+      "vin": "3FMCR9BN9VRE41614",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/44c107d13ad2.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 42023.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sport Big Bend | 4X4 | 200A | COLD WEATHER PKG",
+      "vin": "3FMCR9BN7VRE41434",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/1d42a3bba293.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 39198.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sport Big Bend | 4X4 | 200A | OFF ROAD PKG",
+      "vin": "3FMCR9BN8VRE37392",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/bcd7770a87ee.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 42473.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sport Big Bend | 4X4 | 200A | COLD WEATHER PKG",
+      "vin": "3FMCR9BN5VRE39360",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/c0e2a7446bb2.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 40153.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sport Big Bend | 4X4 | 200A | COLD WEATHER PKG",
+      "vin": "3FMCR9BN5VRE38936",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/1a087347f16c.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 40153.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sport Big Bend | 200A | 4X4 | COLD WEATHER PKG",
+      "vin": "3FMCR9BN5VRE44770",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/57694e310ba8.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 39258.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sport Big Bend | 4X4 | 200A | COLD WEATHER PKG",
+      "vin": "3FMCR9BN7VRE41420",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/99af7569d866.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 39528.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sport Big Bend | 4X4 | 200A | COLD WEATHER PKG",
+      "vin": "3FMCR9BN5VRE35728",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/a8136f6c032c.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 40153.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sport Big Bend | 200A  | 4X4 | BLACK APPEARNCE PKG",
+      "vin": "3FMCR9BN0VRE45034",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/9c65baaead2e.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 42023.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sport Big Bend",
+      "vin": "3FMCR9BN4VRE45036",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/0980c488d5ee.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 39258.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sport Big Bend | 4X4 | 200A | BLACK APPEARENCE PKG",
+      "vin": "3FMCR9BN6VRE36418",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/4c35c7cf904c.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 43918.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sport Big Bend | 200A | 4X4 | BLACK APPERANCE PKG",
+      "vin": "3FMCR9BN9VRE40799",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/f434c29d01c4.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 42023.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sport Big Bend",
+      "vin": "3FMCR9BN4VRE37597",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/f9a0f08f00a0.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 42323.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sport Big Bend | 4x4 | 200A |  BLACK APPEARENCE PKG",
+      "vin": "3FMCR9BN3VRE42760",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/c62cc89d7264.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 42023.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sport Big Bend | 200A | 4X4 | COLD WEATHER PKG",
+      "vin": "3FMCR9BN1VRE44572",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/2cf76fe208f4.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 40058.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sport Big Bend | 200A | 4X4 | BLACK APPERANCE PKG",
+      "vin": "3FMCR9BN7VRE42874",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/4f859ac3e844.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 42023.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sport Big Bend | 200A | 4X4 | BLACK APPERANCE PKG",
+      "vin": "3FMCR9BN2VRE44788",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/f2f7a70d7132.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 42823.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sport Big Bend | 200A | 4X4 | BLACK APPERANCE PKG",
+      "vin": "3FMCR9BN4VRE44761",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/d0885017ecdb.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 44513.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sport Big Bend | 200A | BLACK APPERNCE PKG",
+      "vin": "3FMCR9BN0VRE38536",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/85e432952c3e.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 42323.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sport Badlands | 400A | 4X4 | Badlands Premium Package",
+      "vin": "3FMCR9DA6VRE39992",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/793b1063684f.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 52078.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sport Outer Banks | 4X4 | 300A | OUTER BANKS TECH PKG",
+      "vin": "3FMCR9CN6VRE40628",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/184c125cc835.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 45383.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sport Outer Banks | 4x4 | 300A | TRAILER TOW HITCH",
+      "vin": "3FMCR9CN8VRE41117",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/0bb1f9913632.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 47573.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sport Outer Banks | 4X4 | 300A | OUTER BANKS TECH PKG",
+      "vin": "3FMCR9CN2VRE40898",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/86ea4d7d4339.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 45678.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sport Outer Banks | 4X4 | 300A | OUTER BANKS TECH PKG",
+      "vin": "3FMCR9CN2VRE42263",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/a669b4038322.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 45678.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sport Outer Banks | 4X4 | 300A | BLACK APPEARENCE PKG",
+      "vin": "3FMCR9CN9VRE44284",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/c36e33f3773b.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 49068.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sport Badlands | 400A | 4X4 | Power Moonroof | Drive Modes",
+      "vin": "3FMCR9DA9VRE40702",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/471ea927c104.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 52078.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sport Outer Banks | 4X4 | 300A | CLASS II TRAILER TOW PKG",
+      "vin": "3FMCR9CN0VRE43170",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/d8d8fe4c2bf2.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 47568.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sport Outer Banks | 4X4 | 300A | BLACK APPEARENCE PKG",
+      "vin": "3FMCR9CN3VRE40358",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/835190e9c9af.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 48768.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sport Badlands | 400A | 4X4 | Bronze Package",
+      "vin": "3FMCR9DA4VRE40610",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/ad875fbcf5f0.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 48448.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sport Outer Banks | 4X4 | 300A | KEYLESS ENTRY KEYPAD",
+      "vin": "3FMCR9CN3VRE41011",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/da6a5f831ef4.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 45678.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sport Badlands | 400A | 4X4 | Camping Package | Sasquatch Package",
+      "vin": "3FMCR9DA3VRE41599",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/3d834f08335f.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 56368.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sport Big Bend | 200A | 4X4 | Black Appearance Package",
+      "vin": "3FMCR9BN5VRE46373",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/e87f649614f5.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 43558.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Base | 2 Door | 101A | 4X4 | Drive Modes",
+      "vin": "1FMDE6AH7VLA49059",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/ee6f4570e2fb.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco",
+      "condition": "new",
+      "price": 52878.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Base | 2 Door | 101A | 4X4 | Drive Modes | Sasquatch Package",
+      "vin": "1FMDE6AH7VLA49501",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/d296859d13f8.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco",
+      "condition": "new",
+      "price": 64503.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Outer Banks | 312A | 4X4 | Drive Modes",
+      "vin": "1FMDE8BH5VLA43027",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/50b366214c99.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco",
+      "condition": "new",
+      "price": 64193.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Base | 2 Door | 101A | 4X4 | Drive Modes",
+      "vin": "1FMDE6AH2VLA43329",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/5ad18e074674.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco",
+      "condition": "new",
+      "price": 54573.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Outer Banks | 314A | 4X4 | Drive Modes",
+      "vin": "1FMEE8BN9VLA62478",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/6ccc0df644b8.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco",
+      "condition": "new",
+      "price": 72678.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Outer Banks | 314A | 4X4 | Drive Modes",
+      "vin": "1FMEE8BN7VLA64570",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/cdf6305c8cda.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco",
+      "condition": "new",
+      "price": 72678.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Big Bend | 222A | 4X4 | Drive Modes",
+      "vin": "1FMDE7BH9VLA55689",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/e1232baef7f2.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco",
+      "condition": "new",
+      "price": 64163.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Big Bend | 222A | 4X4 | Drive Modes",
+      "vin": "1FMDE7BH9VLA58236",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/a547a341b866.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco",
+      "condition": "new",
+      "price": 63563.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Outer Banks | 314A | 4X4 | Drive Modes",
+      "vin": "1FMEE8BN2VLA62807",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/684e57a02a52.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco",
+      "condition": "new",
+      "price": 72678.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Big Bend | 222A | 4X4 | Black Diamond Package",
+      "vin": "1FMEE7BH4VLA58598",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/60f29a9f09c8.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco",
+      "condition": "new",
+      "price": 69593.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Outer Banks | 314A | 4X4 | Drive Modes",
+      "vin": "1FMEE8BN8VLA64531",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/08b3a7996d8a.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco",
+      "condition": "new",
+      "price": 72678.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Outer Banks | 314A | 4X4 | Drive Modes",
+      "vin": "1FMEE8BN4VLA62484",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/af9fff11b9c8.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco",
+      "condition": "new",
+      "price": 72678.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Expedition Max Active",
+      "vin": "1FMJK1J89VEA51625",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/6f71bbecccb8.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Expedition",
+      "condition": "new",
+      "price": 98693.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Expedition Max Active",
+      "vin": "1FMJK1J83VEA51149",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/bb84223c72c4.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Expedition",
+      "condition": "new",
+      "price": 99493.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Expedition Max Active",
+      "vin": "1FMJK1J87VEA51574",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/ad7e8b036996.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Expedition",
+      "condition": "new",
+      "price": 99493.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Expedition Max Active",
+      "vin": "1FMJK1J89VEA51186",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/0d078ace3a3e.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Expedition",
+      "condition": "new",
+      "price": 99493.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Ford Expedition Platinum | 4X4 | 7 Seater | Wireless Charing Pad",
       "vin": "1FMJU1MG7VEA31919",
       "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/73b910b47465.html",
@@ -4895,6 +4939,369 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Ford Explorer ",
+      "vin": "1FMUK8DH6VGB23872",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/820df6621103.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "new",
+      "price": 56342.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Explorer ",
+      "vin": "1FMUK8DH2VGB23660",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/5580f7977162.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "new",
+      "price": 57342.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Explorer PLATINUM",
+      "vin": "1FMUK8HH0VGB25918",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/04bd33cb3734.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "new",
+      "price": 66640.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Explorer PLATINUM",
+      "vin": "1FMUK8HH4VGB23833",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/e2f3fc249039.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "new",
+      "price": 63743.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Explorer PLATINUM",
+      "vin": "1FMUK8HH9VGB26792",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/c4cadbeceaf1.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "new",
+      "price": 65843.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Explorer PLATINUM",
+      "vin": "1FMUK8HH9VGB22144",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/009ddfd32867.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "new",
+      "price": 65843.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Explorer ",
+      "vin": "1FMUK8DH9VGB33425",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/dd0df3deacd0.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "new",
+      "price": 56342.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Explorer PLATINUM",
+      "vin": "1FMUK8HH4VGB23332",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/a51f7655a170.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "new",
+      "price": 63743.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Explorer PLATINUM",
+      "vin": "1FMUK8HH4VGB22598",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/879c122ff7d7.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "new",
+      "price": 63743.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Explorer PLATINUM",
+      "vin": "1FMUK8HH3VGB26576",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/e5d003ba092d.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "new",
+      "price": 64543.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Explorer PLATINUM",
+      "vin": "1FMUK8HH8VGB26010",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/f1c16ba6fa0a.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "new",
+      "price": 65740.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Explorer PLATINUM",
+      "vin": "1FMUK8HH8VGB28579",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/53fcef8a52ca.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "new",
+      "price": 65243.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Explorer PLATINUM",
+      "vin": "1FMUK8HH7VGB25558",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/f7c658bc50a7.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "new",
+      "price": 65243.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Explorer Tremor",
+      "vin": "1FMUK8JHXVGB26763",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/d57fb2f6c73a.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "new",
+      "price": 62443.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Explorer PLATINUM",
+      "vin": "1FMWK8HC5VGB26561",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/cacf91b5fae9.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "new",
+      "price": 73742.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Explorer Tremor",
+      "vin": "1FMUK8JHXVGB28593",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/387d9f657891.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "new",
+      "price": 62643.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Explorer Tremor",
+      "vin": "1FMUK8JH4VGB22983",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/632eb38a4831.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "new",
+      "price": 61843.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Explorer Tremor",
+      "vin": "1FMUK8JH4VGB23387",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/5ce56c784732.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "new",
+      "price": 62742.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Explorer Tremor",
+      "vin": "1FMWK8JC6VGB32539",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/9a243407b535.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "new",
+      "price": 72243.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Explorer Tremor",
+      "vin": "1FMWK8JC4VGB28666",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/ee7ef0ae3a22.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "new",
+      "price": 71942.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Explorer Tremor",
+      "vin": "1FMUK8JHXVGB23748",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/8e3b11d3c256.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "new",
+      "price": 61843.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Explorer Tremor",
+      "vin": "1FMUK8JH6VGB23133",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/3fad24c914ba.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "new",
+      "price": 61843.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Explorer Tremor",
+      "vin": "1FMUK8JH8VGB22386",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/0ea88c1c9e00.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "new",
+      "price": 62742.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Explorer Tremor",
+      "vin": "1FMWK8JC3VGB29565",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/eb80aac1d84c.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "new",
+      "price": 72542.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Explorer Tremor",
+      "vin": "1FMWK8JC3VGB33647",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/db10dc278b14.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "new",
+      "price": 72993.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Explorer Tremor",
+      "vin": "1FMWK8JC0VGB33511",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/96d578def223.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "new",
+      "price": 71942.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Explorer Tremor",
+      "vin": "1FMUK8JH8VGB21853",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/0bd99465651f.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "new",
+      "price": 62692.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Explorer Tremor",
+      "vin": "1FMWK8JC9VGB23379",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/659fc8ff982b.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "new",
+      "price": 71690.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Explorer PLATINUM | 4WD | Seats 6 | Keyless Entry Pad",
+      "vin": "1FMWK8HC7VGB41501",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/fdfb2edc032e.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "new",
+      "price": 73643.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Explorer Active | 4WD | Seats 6 | Navigation | Twin Moonroof",
+      "vin": "1FMUK8DHXVGB48354",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/f1f60da8abec.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "new",
+      "price": 57192.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Explorer PLATINUM | 4WD | Seats 6 | Keyless Entry Pad",
+      "vin": "1FMWK8HC6VGB41389",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/d0d5d22dd054.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "new",
+      "price": 73643.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Explorer Active | 4WD | Seats 6 | Twin Panel Moonroof",
+      "vin": "1FMUK8DHXVGB47396",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/b19f3ceb2ced.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "new",
+      "price": 56742.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Explorer Active | 4WD | Seats 6 | Comfort Package",
+      "vin": "1FMUK8DH6VGB41241",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/8dc2cb2080ea.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "new",
+      "price": 56443.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Ford F-150 LARIAT | 501A | 145 | TWIN PANEL MOONROOF",
       "vin": "1FTEW5LC3VKD03616",
       "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/dc63ed04ac2e.html",
@@ -4903,6 +5310,292 @@
       "model": "F-150",
       "condition": "new",
       "price": 89663.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford F-150 Tremor",
+      "vin": "1FTFW4L53VFA79885",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/eeb19e951f85.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 100792.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford F-150 XLT",
+      "vin": "1FTEW3LC5VKD58153",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/6717632fc30a.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 73608.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford F-150 XLT",
+      "vin": "1FTFW3L82VFA82782",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/8213600bd6ac.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 79378.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford F-150 XLT",
+      "vin": "1FTEW3LC7VKD57957",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/fd6a8ca03a75.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 74058.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford F-150 XLT",
+      "vin": "1FTFW3L86VFA84650",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/c71da8b6e6d8.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 78808.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford F-150 XLT",
+      "vin": "1FTFW3L83VFA82421",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/688ec4e192a5.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 78753.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford F-150 Tremor",
+      "vin": "1FTFW4L83VFA83204",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/8f0d3dd4e4ed.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 85373.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford F-150 Lariat",
+      "vin": "1FTEW5LC5VKD59136",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/8c752b73bb6d.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 81383.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford F-150 XLT",
+      "vin": "1FTEW3LC2VKD58921",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/57ad2d3b12b8.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 74058.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford F-150 Lariat",
+      "vin": "1FTEW5LC2VKD58266",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/93d29afce99e.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 81383.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford F-150 Tremor",
+      "vin": "1FTFW4L83VFA86555",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/3ca979b18c2c.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 91723.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford F-150 XLT",
+      "vin": "1FTFW3L87VFA82566",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/0bd11e076adc.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 81403.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford F-150 Tremor",
+      "vin": "1FTFW4L86VFA83813",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/44360f568858.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 93148.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford F-150 XLT | 157 | 302A | Drive Modes | Tow/Haul Package",
+      "vin": "1FTFW3L83VFA97825",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/e1e3ef143053.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 81153.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford F-150 XLT | 157 | 302A | Drive Modes | FX4 Off Road Pkg",
+      "vin": "1FTFW3L81VFA94907",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/9ed44da39268.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 81313.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford F-150 XLT | 157 | 302A | Drive Modes | Tow/Haul Package",
+      "vin": "1FTFW3L84VFA95159",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/448fb7f5c3b1.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 81053.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford F-150 XLT | 157 | 302A | Drive Modes | FX4 Off Road Pkg",
+      "vin": "1FTFW3L80VFA97152",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/a7325ee8327e.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 83478.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford F-150 XLT | 145 | 302A | Black Appearance Package",
+      "vin": "1FTFW3LD8VFA95601",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/a38d2256d6e0.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 81443.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford F-150 XLT | 145 | 302A | Black Appearance Package",
+      "vin": "1FTFW3LD4VFA94834",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/c2a69d2670dd.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 80718.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford F-150 Tremor | 145 | 402A | Drive Modes | Bed Utility Package",
+      "vin": "1FTFW4L83VFA94221",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/6a483316b9a7.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 95288.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford F-150 Tremor | 145 | 401A | Navigation | Drive Modes",
+      "vin": "1FTFW4L87VFA93394",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/29d8ff44762a.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 85072.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford F-150 Lariat | 145 | 502A | Hybrid | Twin Panel Moonroof",
+      "vin": "1FTFW5LD9VFA97062",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/df90f2cc22cd.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 92193.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford F-150 LARIAT | 145 | 501A | Hybrid | Tow/Haul Package",
+      "vin": "1FTFW5LD8VFA99398",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/a588b42c2fdd.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 87913.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford F-150 LARIAT | 145 | 502A | Mobile Office Package",
+      "vin": "1FTFW5LD1VFA95063",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/b2e9d3ba4a23.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 94843.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford F-150 XLT | 157 | 302A | Drive Modes | Tow/Haul Package",
+      "vin": "1FTFW3L83VFA94990",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/4dfcb63470b1.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 80763.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford F-150 Tremor | 145 | 402A | Tow Haul Package",
+      "vin": "1FTFW4L84VFA96785",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/510408fa0dd1.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 97288.0,
       "price_currency": "CAD"
     },
     {
@@ -4958,6 +5651,17 @@
       "model": "F-350",
       "condition": "new",
       "price": 135642.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford F-550 Super Duty ",
+      "vin": "2FD0W5HN9VBA00561",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/bd3cf0f5b05a.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-550",
+      "condition": "new",
+      "price": 112390.0,
       "price_currency": "CAD"
     },
     {
@@ -5038,6 +5742,699 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Ford Maverick Tremor",
+      "vin": "3FTTW8NA8VRA33587",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/eafee0fa5180.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 50438.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Maverick XLT",
+      "vin": "3FTTW8J36VRA48242",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/6d297bf59d7d.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 51143.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Maverick Tremor",
+      "vin": "3FTTW8NA5VRA33448",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/3726ecd6cd4b.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 50438.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Maverick Tremor",
+      "vin": "3FTTW8NAXVRA33350",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/227beb28cb4e.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 51938.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Maverick XLT",
+      "vin": "3FTTW8J38VRA46184",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/46084d53b9a3.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 49993.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Maverick XLT",
+      "vin": "3FTTW8J30VRA47345",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/391f06fe5c97.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 51793.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Maverick XLT",
+      "vin": "3FTTW8J30VRA33655",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/1e1d8cbc622a.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 51193.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Maverick LARIAT",
+      "vin": "3FTTW8S37VRA47843",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/ffa7d143cf88.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 55438.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Maverick XLT",
+      "vin": "3FTTW8J32VRA33866",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/27e7f0d7fd0f.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 48093.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Maverick XLT",
+      "vin": "3FTTW8J32VRA46746",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/0fcf3846176a.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 49993.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Maverick XLT",
+      "vin": "3FTTW8J38VRA33841",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/a832b27cc629.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 52293.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Maverick XL",
+      "vin": "3FTTW8B33VRA46091",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/a5486c52112a.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 45243.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Maverick XLT",
+      "vin": "3FTTW8J33VRA33004",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/3e41f834a801.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 48993.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Maverick LARIAT",
+      "vin": "3FTTW8S35VRA48070",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/534d1e8d8197.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 53638.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Maverick XL",
+      "vin": "3FTTW8B38VRA34289",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/a60723934816.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 44743.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Maverick XLT",
+      "vin": "3FTTW8J39VRA48185",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/f38743a5cd1b.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 50293.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Maverick XLT",
+      "vin": "3FTTW8J32VRA46486",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/b91fa61f65f0.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 49993.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Maverick XLT",
+      "vin": "3FTTW8J31VRA46916",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/09065a22ee34.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 51193.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Maverick LARIAT",
+      "vin": "3FTTW8S36VRA47834",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/f721ff4ec7ac.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 55938.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Maverick XLT",
+      "vin": "3FTTW8J3XVRA47871",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/1dabb93de1f8.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 50593.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Maverick XL",
+      "vin": "3FTTW8B38VRA45969",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/907825350f48.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 44443.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Maverick XLT",
+      "vin": "3FTTW8J3XVRA45909",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/12431eee3f91.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 49993.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Maverick XL",
+      "vin": "3FTTW8B32VRA46177",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/7591fc2e367b.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 44443.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Maverick LARIAT",
+      "vin": "3FTTW8S39VRA47990",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/b38facdcc576.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 55138.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Maverick XLT",
+      "vin": "3FTTW8J39VRA33976",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/9e53164c054b.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 47993.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Maverick Tremor",
+      "vin": "3FTTW8NAXVRA33462",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/515bc1ba242c.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 51938.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Maverick XLT",
+      "vin": "3FTTW8J31VRA45863",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/40413a21184f.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 49993.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Maverick LARIAT",
+      "vin": "3FTTW8S30VRA34187",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/2ff00b42d9c6.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 55138.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Maverick XLT | AWD | Hybrid | 301A | 4K Tow Package",
+      "vin": "3FTTW8J35VRA56316",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/1d30e5ee4fc3.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 51893.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Maverick XLT | AWD | Hybrid | 301A | 4K tow Package",
+      "vin": "3FTTW8J35VRA56459",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/0f6948d479ba.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 48893.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Maverick XLT | AWD | Hybrid | 301A | XLT Luxury Package",
+      "vin": "3FTTW8J3XVRA56148",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/87e86b52a90a.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 50093.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Maverick XLT | AWD | Hybrid | 301A | Black Appearance Package",
+      "vin": "3FTTW8J35VRA56378",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/5d2160245a29.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 52293.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Maverick XLT | AWD | Hybrid | 301A | 4K Tow Package",
+      "vin": "3FTTW8J31VRA57687",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/7a8470512cbf.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 51943.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Maverick XLT | AWD | Hybrid | 301A | Black Appearance Package",
+      "vin": "3FTTW8J35VRA57661",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/d2ae7c380c44.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 48943.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Mustang Mach-E Select | AWD | Electric | 88 Kwh | Winter Package",
+      "vin": "3FMTK1SU1VMA01798",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/f87733c99e2c.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "condition": "new",
+      "price": 56898.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Mustang Mach-E GT | AWD | Electric | 91 Kwh | Drive Modes",
+      "vin": "3FMTK4SX2VMA01708",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/ba457470329e.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "condition": "new",
+      "price": 74868.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Mustang Mach-E Premium | AWD | Electric | 88 Kwh | Panoramic Roof",
+      "vin": "3FMTK3SU3VMA01720",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/fb4556598225.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "condition": "new",
+      "price": 60768.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Mustang Mach-E Select | AWD | Electric | 88 Kwh | Winter Package",
+      "vin": "3FMTK1SU8VMA02172",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/7f8430ce6332.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "condition": "new",
+      "price": 55488.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Mustang Mach-E Select | AWD | 88 Kwh | Comfort Package",
+      "vin": "3FMTK1SU0VMA01792",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/ffb7bc60bf53.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "condition": "new",
+      "price": 55488.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Mustang Mach-E Select | AWD | Electric | 88 Kwh | Comfort Package",
+      "vin": "3FMTK1SU4VMA01682",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/3f54f7935d0a.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "condition": "new",
+      "price": 56898.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Mustang Mach-E Premium | AWD | Electric | 88 Kwh | Drive Modes",
+      "vin": "3FMTK3SU9VMA02032",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/5e623fb21f21.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "condition": "new",
+      "price": 56688.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Mustang Mach-E ",
+      "vin": "3FMTK1SU6VMA01800",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/83b0a9d5336b.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "condition": "new",
+      "price": 53488.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Mustang Mach-E Premium | AWD | Electric | 88 Kwh | Panoramic Roof",
+      "vin": "3FMTK3SU7VMA01879",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/87cc2b8b1faf.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "condition": "new",
+      "price": 60768.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Mustang Mach-E Premium | AWD | Electric | 88 Kwh | Drive Modes",
+      "vin": "3FMTK3SUXVMA01648",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/be023ac90b1c.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "condition": "new",
+      "price": 61568.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Mustang Mach-E Premium | AWD | Electric | 88 Kwh | Drive Modes",
+      "vin": "3FMTK3SUXVMA01911",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/f1927edc2554.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "condition": "new",
+      "price": 60768.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Mustang Mach-E Premium | AWD | Electric | 88 Kwh | Panoramic Roof Package",
+      "vin": "3FMTK3SU2VMA01501",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/c5fe2d8095ef.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "condition": "new",
+      "price": 60768.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Mustang Mach-E Select | AWD | Electric | 88 Kwh | Drive Modes",
+      "vin": "3FMTK1SU7VMA02471",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/010c69d0ad03.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "condition": "new",
+      "price": 53488.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Mustang Mach-E Select | AWD | Electric | 88 Kwh | Winter Package",
+      "vin": "3FMTK1SU3VMA01687",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/7ce2f8e3ffd1.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "condition": "new",
+      "price": 54688.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Mustang Mach-E Select | AWD | Electric | 88 Kwh | Drive Modes",
+      "vin": "3FMTK1SU9VMA01760",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/5d53dd40ad18.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "condition": "new",
+      "price": 53488.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Mustang Mach-E 91KWH EXT RANGE | GT | ALL WHEEL DRIVE",
+      "vin": "3FMTK4SX4VMA01807",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/1d1a895fae76.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "condition": "new",
+      "price": 76553.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Mustang Mach-E Premium | AWD | Electric | 88 Kwh | Drive Modes",
+      "vin": "3FMTK3SU9VMA01544",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/6d0db0ffa8bf.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "condition": "new",
+      "price": 56688.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Mustang Mach-E Select | AWD | Electric | 88 Kwh | Comfort Package",
+      "vin": "3FMTK1SU8VMA01894",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/a5613be45d7b.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "condition": "new",
+      "price": 60773.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Mustang Mach-E 91KWH EXT RANGE | GT | ALL WHEEL DRIVE",
+      "vin": "3FMTK4SX6VMA02232",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/edf26a727b13.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "condition": "new",
+      "price": 75463.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Mustang Mach-E ",
+      "vin": "3FMTK1SU8VMA01927",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/47890ee15fb3.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "condition": "new",
+      "price": 53488.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Ranger ",
+      "vin": "1FTER4PH2VLE01330",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/1828fcc49043.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Ranger",
+      "condition": "new",
+      "price": 50288.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Ranger ",
+      "vin": "1FTER4PH9VLE01423",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/61f88593f0b4.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Ranger",
+      "condition": "new",
+      "price": 50288.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Ranger ",
+      "vin": "1FTER4PH7VLE05650",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/2ec3a63ec262.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Ranger",
+      "condition": "new",
+      "price": 50288.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Ranger ",
+      "vin": "1FTER4PH6VLE02514",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/f84e62443ca9.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Ranger",
+      "condition": "new",
+      "price": 50888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Ranger ",
+      "vin": "1FTER4PH0VLE05358",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/080a041c58d4.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Ranger",
+      "condition": "new",
+      "price": 50488.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Ranger XLT | 128 | 301A | Black Appearance Package",
+      "vin": "1FTER4HH1VLE08509",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/9c7019492df7.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Ranger",
+      "condition": "new",
+      "price": 56933.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Ranger XLT | 128 | 301A | FX4 Off-Road Package",
+      "vin": "1FTER4HN4VLE07490",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/c4af73050ecc.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Ranger",
+      "condition": "new",
+      "price": 62983.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Ranger XLT | 128 | 301A | Navigation | Blind Spot Monitor",
+      "vin": "1FTER4HH9VLE07589",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/d8749cc4e2d9.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Ranger",
+      "condition": "new",
+      "price": 58733.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Ranger LARIAT | 128 | 500A | Convenience Package",
+      "vin": "1FTER4KN7VLE14099",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/fc5ea9aa86f1.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Ranger",
+      "condition": "new",
+      "price": 73188.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Ford Transit Cargo Van Others",
       "vin": "1FTYE1Y80VKA36920",
       "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/d668a547cb81.html",
@@ -5079,6 +6476,17 @@
       "model": "Transit Cargo",
       "condition": "new",
       "price": 78838.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Transit Cargo Van Others",
+      "vin": "1FTBR2CG0VKA75893",
+      "url": "https://willyml1979-dotcom.github.io/island-ford-mirror/new/828148f8d694.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Transit Cargo",
+      "condition": "new",
+      "price": 80278.0,
       "price_currency": "CAD"
     },
     {
